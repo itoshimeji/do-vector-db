@@ -1,0 +1,8 @@
+allowBuilds:
+  esbuild: true
+  workerd: true
+
+# vp (Vite+) ships its own builds of Vite and Vitest; every package resolves to them.
+overrides:
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
+  vitest: 5.1.2

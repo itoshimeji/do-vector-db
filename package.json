@@ -1,0 +1,22 @@
+{
+  "name": "do-vector-db",
+  "version": "0.0.0",
+  "private": true,
+  "description": "An exact vector search on a Durable Object's SQLite, one object per user.",
+  "type": "module",
+  "scripts": {
+    "dev": "cf dev",
+    "test": "vp test run --config vitest.config.ts",
+    "types": "cf workers types",
+    "check": "pnpm types && vp check",
+    "fix": "pnpm types && vp check --fix",
+    "bench": "node bench/run.ts"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.0.0-rc.9",
+    "@cloudflare/vitest-plugin": "^1.10.3",
+    "@types/node": "^26.6.11",
+    "cf": "1.0.0-rc.7",
+    "vite-plus": "1.9.0"
+  }
+}
